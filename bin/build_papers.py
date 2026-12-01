@@ -29,6 +29,8 @@ VENUE_ABBR = {
     "Wellbeing, space and society": "Wellbeing, Space &amp; Society",
     "BMC public health": "BMC Public Health",
     "Proceedings of the International AAAI Conference on Web and Social Media (ICWSM)": "Proc. ICWSM",
+    "Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI)": "Proc. AAAI",
+    "Proceedings of the 2027 Conference of the European Chapter of the Association for Computational Linguistics (EACL)": "Proc. EACL",
     "Journal of Survey Statistics and Methodology": "J. Survey Statistics &amp; Methodology",
 }
 
